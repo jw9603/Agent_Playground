@@ -418,47 +418,6 @@ episodic_memory.add_example(
 ```
 
 ---
-
-## 📈 성능 개선 효과
-
-### Before (메모리 시스템 없음)
-- ❌ 하드코딩된 규칙만 사용
-- ❌ 과거 경험 활용 불가
-- ❌ 사용자 프로필 미반영
-- ❌ 컨텍스트 부족
-
-### After (메모리 시스템 통합)
-- ✅ Few-shot 학습으로 분류 정확도 향상
-- ✅ 절차적 규칙으로 일관된 동작
-- ✅ 사용자 프로필 기반 개인화
-- ✅ 과거 상호작용 기억 및 활용
-
----
-
-## 🔧 확장 가능성
-
-### 1. Vector DB 통합
-현재는 딕셔너리로 메모리를 관리하지만, 실제 서비스에서는:
-- **Episodic Memory**: ChromaDB, Pinecone
-- **Semantic Memory**: PostgreSQL + pgvector
-
-### 2. 장기 메모리 저장
-- SQLite, PostgreSQL 등으로 영구 저장
-- 세션 간 메모리 공유
-
-### 3. 메모리 우선순위 및 망각
-- 중요도가 낮은 기억은 자동 삭제
-- LRU (Least Recently Used) 정책
-
-### 4. 멀티 유저 지원
-```python
-# 사용자별 메모리 인스턴스
-jiwon_memory = create_semantic_memory("Jiwon")
-alice_memory = create_semantic_memory("Alice")
-```
-
----
-
 ## 📚 참고 자료
 
 ### 인간 메모리 시스템
@@ -471,29 +430,3 @@ alice_memory = create_semantic_memory("Alice")
 - [LangChain Memory Types](https://python.langchain.com/docs/modules/memory/)
 
 ---
-
-## ✅ 체크리스트
-
-메모리 시스템 구현 완료:
-- [x] Episodic Memory 구현
-- [x] Procedural Memory 구현
-- [x] Semantic Memory 구현
-- [x] Memory Tools 구현
-- [x] Triage에 Episodic Memory 통합
-- [x] Agent에 Procedural Memory 통합
-- [x] Agent에 Semantic Memory 통합
-- [x] 통합 테스트 예제 작성
-- [x] 문서화
-
----
-
-## 🎓 학습 포인트
-
-1. **메모리의 중요성**: Agent는 과거 경험을 학습하고 활용할 수 있어야 함
-2. **메모리 타입별 역할**: 각 메모리는 고유한 목적과 사용 시점이 있음
-3. **동적 학습**: 새로운 경험을 지속적으로 학습하여 성능 향상
-4. **개인화**: 사용자별 프로필과 선호도 반영
-
----
-
-
