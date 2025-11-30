@@ -428,5 +428,6 @@ episodic_memory.add_example(
 ### LangChain/LangGraph 메모리
 - [LangGraph Memory Documentation](https://langchain-ai.github.io/langgraph/concepts/memory/)
 - [LangChain Memory Types](https://python.langchain.com/docs/modules/memory/)
+- [DeepLearning.AI](https://www.deeplearning.ai/short-courses/long-term-agentic-memory-with-langgraph/?utm_source=chatgpt.com)
 
 ---
